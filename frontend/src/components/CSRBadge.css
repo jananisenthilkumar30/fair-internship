@@ -1,0 +1,23 @@
+.badge-container {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.csr-green {
+  background-color: #27ae60;
+  color: white;
+}
+
+.startup-orange {
+  background-color: #f39c12;
+  color: white;
+}
